@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "879483800102",
+    "project_id": "bearkuliner-46c7d",
+    "storage_bucket": "bearkuliner-46c7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879483800102:android:eb78264406afbe27ca74e7",
+        "android_client_info": {
+          "package_name": "com.example.bearkuliner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoaQ4A9AV654tzXK6ND-3P6LBdH63j93M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
